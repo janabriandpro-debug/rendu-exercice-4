@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projets — Studio Jana</title>
+  <meta name="description" content="Tous les projets de Studio Jana : branding, direction artistique, illustration, typographie et UX-UI design.">
+
+  <!-- Google Fonts : Space Grotesk -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Feuilles de style dans l'ordre imposé -->
+  <link rel="stylesheet" href="variables.css">
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="nav.css">
+  <link rel="stylesheet" href="hero.css">
+  <link rel="stylesheet" href="projects.css">
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="footer.css">
+</head>
+<body>
+
+  <!-- =============================================
+       NAVIGATION PRINCIPALE
+       ============================================= -->
+  <header>
+    <nav class="site-nav" aria-label="Navigation principale">
+      <a href="index.html" class="nav-logo">Studio Jana</a>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="galerie-projets.html">Projets</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <ul class="nav-social">
+          <li><a href="https://instagram.com" aria-label="Instagram de Studio Jana" target="_blank" rel="noopener">IG</a></li>
+          <li><a href="https://behance.net" aria-label="Behance de Studio Jana" target="_blank" rel="noopener">BE</a></li>
+          <li><a href="https://linkedin.com" aria-label="LinkedIn de Studio Jana" target="_blank" rel="noopener">LI</a></li>
+        </ul>
+        <a href="contact.html" class="nav-cta">Travailler ensemble</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="nav-spacer"></div>
+
+  <main>
+
+    <!-- =============================================
+         EN-TÊTE DE PAGE GALERIE
+         ============================================= -->
+    <section class="hero" style="min-height: 40vh; justify-content: flex-end;" aria-labelledby="galerie-heading">
+      <h1 class="hero-title" id="galerie-heading">Tous les projets</h1>
+      <p class="hero-tagline">
+        Branding, direction artistique, typographie, illustration, UX-UI — chaque projet raconte une histoire visuelle ancrée dans le réel.
+      </p>
+    </section>
+
+    <!-- =============================================
+         FILTRES PAR DISCIPLINE (non interactifs, statiques)
+         ============================================= -->
+    <section class="projects-section" style="padding-top: var(--spacing-md); padding-bottom: var(--spacing-md);" aria-label="Filtres disciplines">
+      <ul class="hero-disciplines" aria-label="Disciplines disponibles">
+        <li class="hero-discipline-tag">Tous</li>
+        <li class="hero-discipline-tag">Branding</li>
+        <li class="hero-discipline-tag">Direction artistique</li>
+        <li class="hero-discipline-tag">Design graphique</li>
+        <li class="hero-discipline-tag">Illustration</li>
+        <li class="hero-discipline-tag">Typographie</li>
+        <li class="hero-discipline-tag">UX-UI</li>
+      </ul>
+    </section>
+
+    <!-- =============================================
+         GRILLE COMPLÈTE DES PROJETS
+         ============================================= -->
+    <section class="projects-section" aria-labelledby="all-projects-heading">
+
+      <h2 class="section-title" id="all-projects-heading">2023 — 2025</h2>
+
+      <div class="projects-grid--large">
+
+        <!-- Projet 01 -->
+        <article class="project-card">
+          <div class="project-card-image">
+            <img
+              src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80"
+              alt="Massif montagneux enveloppé de brume au lever du jour, texture argentique"
+            >
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-meta">
+              <span class="project-card-discipline">Branding</span>
+              <span class="project-card-year">2024</span>
+            </div>
+            <h3 class="project-card-title">Natura Collective</h3>
+            <p class="project-card-desc">Identité visuelle complète pour un collectif d'artisans engagés dans une économie circulaire et locale.</p>
+            <a href="projet-01.html" class="project-card-link">Voir le projet →</a>
+          </div>
+        </article>
+
+        <!-- Projet 02 -->
+        <article class="project-card">
+          <div class="project-card-image">
+            <img
+              src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=800&q=80"
+              alt="Forêt de bouleaux sous une lumière rasante d'automne, grain photographique visible"
+            >
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-meta">
+              <span class="project-card-discipline">Direction artistique</span>
+              <span class="project-card-year">2024</span>
+            </div>
+            <h3 class="project-card-title">Almanach Sauvage</h3>
+            <p class="project-card-desc">Direction artistique d'une revue annuelle dédiée aux paysages ruraux oubliés de France.</p>
+            <a href="projet-02.html" class="project-card-link">Voir le projet →</a>
+          </div>
+        </article>
+
+        <!-- Projet 03 -->
+        <article class="project-card">
+          <div class="project-card-image">
+            <img
+              src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80"
+              alt="Crête rocheuse photographiée au flash la nuit, contraste dramatique et grain argentique"
+            >
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-meta">
+              <span class="project-card-discipline">Design graphique</span>
+              <span class="project-card-year">2023</span>
+            </div>
+            <h3 class="project-card-title">Strata</h3>
+            <p class="project-card-desc">Système graphique pour une exposition de géologie contemporaine au Muséum national d'Histoire naturelle.</p>
+            <a href="projet-03.html" class="project-card-link">Voir le projet →</a>
+          </div>
+        </article>
+
+        <!-- Projet 04 -->
+        <article class="project-card">
+          <div class="project-card-image">
+            <img
+              src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800&q=80"
+              alt="Sommet enneigé sous un ciel étoilé, prise au flash argentique, grain prononcé"
+            >
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-meta">
+              <span class="project-card-discipline">Typographie</span>
+              <span class="project-card-year">2025</span>
+            </div>
+            <h3 class="project-card-title">Terminus Sans</h3>
+            <p class="project-card-desc">Conception d'une famille typographique sans-sérif à caractère minéral, inspirée des signalétiques de haute montagne.</p>
+            <a href="projet-04.html" class="project-card-link">Voir le projet →</a>
+          </div>
+        </article>
+
+        <!-- Projet 05 -->
+        <article class="project-card">
+          <div class="project-card-image">
+            <img
+              src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&q=80"
+              alt="Sous-bois traversé par des rais de lumière au petit matin, effet grain argentique"
+            >
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-meta">
+              <span class="project-card-discipline">Illustration</span>
+              <span class="project-card-year">2025</span>
+            </div>
+            <h3 class="project-card-title">Herbier №3</h3>
+            <p class="project-card-desc">Série d'illustrations botaniques pour une édition de luxe sur la flore sauvage des Alpes françaises.</p>
+            <a href="projet-05.html" class="project-card-link">Voir le projet →</a>
+          </div>
+        </article>
+
+        <!-- Projet 06 -->
+        <article class="project-card">
+          <div class="project-card-image">
+            <img
+              src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=800&q=80"
+              alt="Sentier de montagne photographié en contre-plongée, ciel dramatique et flash frontal"
+            >
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-meta">
+              <span class="project-card-discipline">UX-UI Design</span>
+              <span class="project-card-year">2024</span>
+            </div>
+            <h3 class="project-card-title">Terroir App</h3>
+            <p class="project-card-desc">Interface de géolocalisation pour une application de découverte de producteurs locaux et de circuits courts.</p>
+            <a href="projet-06.html" class="project-card-link">Voir le projet →</a>
+          </div>
+        </article>
+
+        <!-- Projet 07 -->
+        <article class="project-card">
+          <div class="project-card-image">
+            <img
+              src="https://images.unsplash.com/photo-1523712999610-f77fbcfc3843?w=800&q=80"
+              alt="Lumière filtrant à travers des pins en altitude, atmosphère brumeuse et grain de film"
+            >
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-meta">
+              <span class="project-card-discipline">Branding</span>
+              <span class="project-card-year">2023</span>
+            </div>
+            <h3 class="project-card-title">Racines Studio</h3>
+            <p class="project-card-desc">Refonte complète de l'identité d'un studio de céramique artisanale basé en Auvergne, de la marque au packaging.</p>
+            <a href="projet-07.html" class="project-card-link">Voir le projet →</a>
+          </div>
+        </article>
+
+        <!-- Projet 08 -->
+        <article class="project-card">
+          <div class="project-card-image">
+            <img
+              src="https://images.unsplash.com/photo-1470770903676-69b98201ea1c?w=800&q=80"
+              alt="Lac de montagne reflétant un ciel d'orage, photographie argentique avec flash d'ambiance"
+            >
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-meta">
+              <span class="project-card-discipline">Direction artistique</span>
+              <span class="project-card-year">2023</span>
+            </div>
+            <h3 class="project-card-title">Eaux Claires</h3>
+            <p class="project-card-desc">Direction artistique d'une campagne photographique pour une marque d'eau de source des Pyrénées françaises.</p>
+            <a href="projet-08.html" class="project-card-link">Voir le projet →</a>
+          </div>
+        </article>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- =============================================
+       FOOTER
+       ============================================= -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">Studio Jana</span>
+        <a href="mailto:bonjour@studiojana.fr" class="footer-email">bonjour@studiojana.fr</a>
+      </div>
+      <div class="footer-social">
+        <span class="footer-social-title">Suivre le studio</span>
+        <ul class="footer-social-links">
+          <li><a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram de Studio Jana">Instagram</a></li>
+          <li><a href="https://behance.net" target="_blank" rel="noopener" aria-label="Behance de Studio Jana">Behance</a></li>
+          <li><a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn de Studio Jana">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <a href="mentions-legales.html" class="footer-legal">Mentions légales</a>
+      <p class="footer-copy">© 2025 Studio Jana. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>À propos — Studio Jana</title>
+  <meta name="description" content="Studio Jana — Un studio de design graphique indépendant spécialisé en direction artistique et branding.">
+
+  <!-- Google Fonts : Space Grotesk -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Feuilles de style dans l'ordre imposé -->
+  <link rel="stylesheet" href="variables.css">
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="nav.css">
+  <link rel="stylesheet" href="hero.css">
+  <link rel="stylesheet" href="projects.css">
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="footer.css">
+
+  <!-- Styles propres à la page À propos -->
+  <style>
+    /* Section bio principale */
+    .about-section {
+      padding: var(--spacing-xl) var(--spacing-lg);
+      background-color: var(--bg-page);
+    }
+
+    /* Disposition photo + texte */
+    .about-layout {
+      display: flex;
+      flex-direction: row;
+      gap: var(--spacing-xl);
+      align-items: flex-start;
+    }
+
+    /* Photo de profil */
+    .about-photo {
+      flex-shrink: 0;
+      width: 340px;
+      border: var(--border-brutal);
+    }
+
+    .about-photo img {
+      width: 100%;
+      display: block;
+      filter: contrast(1.1) saturate(0.7) sepia(0.15);
+    }
+
+    .about-photo figcaption {
+      font-family: var(--font-body);
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      font-style: italic;
+      padding: var(--spacing-sm);
+      border-top: var(--border-brutal);
+    }
+
+    /* Bloc texte bio */
+    .about-text {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: var(--spacing-lg);
+    }
+
+    .about-name {
+      font-family: var(--font-heading);
+      font-size: calc(var(--font-size-base) * 3);
+      font-weight: 700;
+      color: var(--text-primary);
+      text-transform: uppercase;
+      letter-spacing: -0.03em;
+      line-height: 0.95;
+    }
+
+    .about-role {
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--color-accent);
+      margin-top: calc(var(--spacing-sm) * -1);
+    }
+
+    .about-bio {
+      font-family: var(--font-body);
+      font-size: calc(var(--font-size-base) * 1.05);
+      color: var(--text-secondary);
+      line-height: 1.8;
+      max-width: 620px;
+    }
+
+    /* Compétences listées */
+    .about-skills {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: var(--spacing-sm);
+    }
+
+    .about-skill-tag {
+      font-family: var(--font-body);
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-primary);
+      border: 2px solid var(--text-primary);
+      padding: 4px var(--spacing-sm);
+    }
+
+    /* Section clients */
+    .clients-section {
+      padding: var(--spacing-xl) var(--spacing-lg);
+      background-color: var(--bg-card);
+      border-top: var(--border-brutal);
+    }
+
+    .clients-list {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: var(--spacing-xl);
+      align-items: center;
+    }
+
+    .clients-list-item {
+      font-family: var(--font-heading);
+      font-size: calc(var(--font-size-base) * 1.5);
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      letter-spacing: -0.02em;
+    }
+
+    /* Section approche */
+    .approach-section {
+      padding: var(--spacing-xl) var(--spacing-lg);
+      background-color: var(--bg-page);
+      border-top: var(--border-brutal);
+    }
+
+    .approach-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--spacing-lg);
+      margin-top: var(--spacing-lg);
+    }
+
+    .approach-item {
+      display: flex;
+      flex-direction: column;
+      gap: var(--spacing-sm);
+      border-top: var(--border-brutal);
+      padding-top: var(--spacing-md);
+    }
+
+    .approach-number {
+      font-family: var(--font-heading);
+      font-size: calc(var(--font-size-base) * 3);
+      font-weight: 700;
+      color: var(--color-accent);
+      line-height: 1;
+    }
+
+    .approach-title {
+      font-family: var(--font-heading);
+      font-size: calc(var(--font-size-base) * 1.1);
+      font-weight: 700;
+      color: var(--text-primary);
+      text-transform: uppercase;
+    }
+
+    .approach-desc {
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    /* --- Responsive : mobile max 768px --- */
+    @media (max-width: 768px) {
+      .about-section {
+        padding: var(--spacing-lg) var(--spacing-md);
+      }
+
+      .about-layout {
+        flex-direction: column;
+        gap: var(--spacing-lg);
+      }
+
+      .about-photo {
+        width: 100%;
+      }
+
+      .about-name {
+        font-size: calc(var(--font-size-base) * 2);
+      }
+
+      .clients-section {
+        padding: var(--spacing-lg) var(--spacing-md);
+      }
+
+      .approach-section {
+        padding: var(--spacing-lg) var(--spacing-md);
+      }
+
+      .approach-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =============================================
+       NAVIGATION PRINCIPALE
+       ============================================= -->
+  <header>
+    <nav class="site-nav" aria-label="Navigation principale">
+      <a href="index.html" class="nav-logo">Studio Jana</a>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="galerie-projets.html">Projets</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <ul class="nav-social">
+          <li><a href="https://instagram.com" aria-label="Instagram de Studio Jana" target="_blank" rel="noopener">IG</a></li>
+          <li><a href="https://behance.net" aria-label="Behance de Studio Jana" target="_blank" rel="noopener">BE</a></li>
+          <li><a href="https://linkedin.com" aria-label="LinkedIn de Studio Jana" target="_blank" rel="noopener">LI</a></li>
+        </ul>
+        <a href="contact.html" class="nav-cta">Travailler ensemble</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="nav-spacer"></div>
+
+  <main>
+
+    <!-- =============================================
+         EN-TÊTE DE PAGE
+         ============================================= -->
+    <section class="hero" style="min-height: 35vh; justify-content: flex-end;" aria-labelledby="about-heading">
+      <h1 class="hero-title" id="about-heading">Le Studio</h1>
+      <p class="hero-tagline">
+        Un studio indépendant qui croit que les meilleures images naissent d'une observation patiente du monde brut.
+      </p>
+    </section>
+
+    <!-- =============================================
+         SECTION BIO
+         ============================================= -->
+    <section class="about-section" aria-labelledby="bio-heading">
+
+      <div class="about-layout">
+
+        <!-- Photo -->
+        <figure class="about-photo">
+          <img
+            src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=600&q=80"
+            alt="Jana Müller, directrice artistique, portrait en extérieur sur fond de végétation"
+          >
+          <figcaption>Jana Müller — Directrice artistique, Paris</figcaption>
+        </figure>
+
+        <!-- Texte -->
+        <div class="about-text">
+
+          <div>
+            <h2 class="about-name" id="bio-heading">Jana Müller</h2>
+            <p class="about-role">Directrice artistique & designer graphique</p>
+          </div>
+
+          <p class="about-bio">
+            Jana Müller a fondé Studio Jana en 2019 après six ans dans des agences parisiennes de design et de communication. Formée à l'ESAG Penninghen, elle développe une pratique centrée sur l'essentiel : aller chercher dans la matière, la nature et le silence les formes qui donnent aux projets leur densité. Studio Jana intervient principalement pour des marques culturelles, des éditeurs et des artisans qui veulent une identité visuelle qui dure. Chaque collaboration commence par une immersion — dans le contexte du client, dans son territoire, dans ses gestes. Ce qui en sort n'est jamais un logo seul, mais un système complet, cohérent, vivant. Jana enseigne également la direction artistique à l'École supérieure des arts appliqués de Paris.
+          </p>
+
+          <!-- Compétences -->
+          <ul class="about-skills" aria-label="Disciplines maîtrisées">
+            <li class="about-skill-tag">Direction artistique</li>
+            <li class="about-skill-tag">Design graphique</li>
+            <li class="about-skill-tag">Branding</li>
+            <li class="about-skill-tag">Typographie</li>
+            <li class="about-skill-tag">Illustration</li>
+            <li class="about-skill-tag">UX-UI Design</li>
+            <li class="about-skill-tag">Édition</li>
+            <li class="about-skill-tag">Signalétique</li>
+          </ul>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =============================================
+         SECTION APPROCHE
+         ============================================= -->
+    <section class="approach-section" aria-labelledby="approach-heading">
+
+      <h2 class="section-title" id="approach-heading">L'approche</h2>
+
+      <div class="approach-grid">
+
+        <article class="approach-item">
+          <span class="approach-number">01</span>
+          <h3 class="approach-title">Observer avant de dessiner</h3>
+          <p class="approach-desc">Chaque projet commence par une phase d'observation. On écoute, on lit, on marche. Les formes naissent toujours d'une présence au réel.</p>
+        </article>
+
+        <article class="approach-item">
+          <span class="approach-number">02</span>
+          <h3 class="approach-title">Construire des systèmes</h3>
+          <p class="approach-desc">Un logo seul ne fait pas une identité. Studio Jana conçoit des systèmes complets — couleur, typographie, grille, ton — cohérents à toutes les échelles.</p>
+        </article>
+
+        <article class="approach-item">
+          <span class="approach-number">03</span>
+          <h3 class="approach-title">Durer dans le temps</h3>
+          <p class="approach-desc">Les tendances passent, les identités fortes restent. Le studio privilégie les choix robustes qui traversent les années sans vieillir.</p>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- =============================================
+         SECTION CLIENTS
+         ============================================= -->
+    <section class="clients-section" aria-labelledby="clients-heading">
+
+      <h2 class="section-title" id="clients-heading">Ils nous ont fait confiance</h2>
+
+      <ul class="clients-list" aria-label="Liste des clients du studio">
+        <li class="clients-list-item">Éditions du Seuil</li>
+        <li class="clients-list-item">Muséum d'Histoire Naturelle</li>
+        <li class="clients-list-item">Natura Collective</li>
+        <li class="clients-list-item">Terroir App</li>
+        <li class="clients-list-item">Racines Studio</li>
+        <li class="clients-list-item">Eaux Claires</li>
+      </ul>
+
+    </section>
+
+    <!-- =============================================
+         CTA CONTACT
+         ============================================= -->
+    <section class="cta-block" aria-label="Appel à l'action contact">
+      <h2 class="cta-title">Parlons de votre projet</h2>
+      <a href="contact.html" class="cta-button">Prendre contact</a>
+    </section>
+
+  </main>
+
+  <!-- =============================================
+       FOOTER
+       ============================================= -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">Studio Jana</span>
+        <a href="mailto:bonjour@studiojana.fr" class="footer-email">bonjour@studiojana.fr</a>
+      </div>
+      <div class="footer-social">
+        <span class="footer-social-title">Suivre le studio</span>
+        <ul class="footer-social-links">
+          <li><a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram de Studio Jana">Instagram</a></li>
+          <li><a href="https://behance.net" target="_blank" rel="noopener" aria-label="Behance de Studio Jana">Behance</a></li>
+          <li><a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn de Studio Jana">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <a href="mentions-legales.html" class="footer-legal">Mentions légales</a>
+      <p class="footer-copy">© 2025 Studio Jana. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

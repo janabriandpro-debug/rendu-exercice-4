@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Almanach Sauvage — Studio Jana</title>
+  <meta name="description" content="Almanach Sauvage — Direction artistique d'une revue annuelle sur les paysages ruraux français.">
+
+  <!-- Google Fonts : Space Grotesk -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Feuilles de style dans l'ordre imposé -->
+  <link rel="stylesheet" href="variables.css">
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="nav.css">
+  <link rel="stylesheet" href="hero.css">
+  <link rel="stylesheet" href="projects.css">
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="footer.css">
+
+  <!-- CSS spécifique aux pages de détail projet (gabarit partagé) -->
+  <link rel="stylesheet" href="projet.css">
+</head>
+<body>
+
+  <!-- =============================================
+       NAVIGATION PRINCIPALE
+       ============================================= -->
+  <header>
+    <nav class="site-nav" aria-label="Navigation principale">
+      <a href="index.html" class="nav-logo">Studio Jana</a>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="galerie-projets.html">Projets</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <ul class="nav-social">
+          <li><a href="https://instagram.com" aria-label="Instagram de Studio Jana" target="_blank" rel="noopener">IG</a></li>
+          <li><a href="https://behance.net" aria-label="Behance de Studio Jana" target="_blank" rel="noopener">BE</a></li>
+          <li><a href="https://linkedin.com" aria-label="LinkedIn de Studio Jana" target="_blank" rel="noopener">LI</a></li>
+        </ul>
+        <a href="contact.html" class="nav-cta">Travailler ensemble</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="nav-spacer"></div>
+
+  <main>
+
+    <!-- =============================================
+         IMAGE PLEINE LARGEUR — Style argentique, flash, nature
+         Pour créer un nouveau projet : copie ce fichier, renomme-le (projet-03.html, etc.)
+         puis remplace uniquement : le titre, la discipline, l'année, les textes et les images.
+         ============================================= -->
+    <div class="projet-hero-image">
+      <img
+        src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=1600&q=85"
+        alt="Forêt de bouleaux baignée dans une lumière d'automne oblique — grain argentique visible, flash d'ambiance naturel"
+      >
+    </div>
+
+    <!-- =============================================
+         CONTENU TEXTE DU PROJET
+         ============================================= -->
+    <section class="projet-content" aria-labelledby="projet-titre">
+
+      <div class="projet-layout">
+
+        <!-- Méta-données à gauche -->
+        <aside class="projet-meta" aria-label="Informations du projet">
+
+          <div>
+            <p class="projet-meta-label">Discipline</p>
+            <p class="projet-meta-value">Direction artistique</p>
+          </div>
+
+          <div>
+            <p class="projet-meta-label">Année</p>
+            <p class="projet-meta-value">2024</p>
+          </div>
+
+          <div>
+            <p class="projet-meta-label">Client</p>
+            <p class="projet-meta-value">Éditions du Vieux Chêne</p>
+          </div>
+
+          <div>
+            <p class="projet-meta-label">Prestations</p>
+            <p class="projet-meta-value">Direction artistique, mise en page, sélection photo, couverture</p>
+          </div>
+
+        </aside>
+
+        <!-- Corps du projet à droite -->
+        <div class="projet-text">
+
+          <h1 class="projet-title" id="projet-titre">Almanach Sauvage</h1>
+
+          <p class="projet-intro">
+            Une revue annuelle qui documente les paysages ruraux oubliés de France — direction artistique conçue pour tenir à l'écart de toute esthétique nostalgique convenue.
+          </p>
+
+          <p class="projet-body">
+            Les Éditions du Vieux Chêne publient chaque automne un almanach photographique sur un territoire rural français. Lors de leur troisième édition, elles ont confié à Studio Jana la refonte complète de la direction artistique — avec une exigence claire : rompre avec la douceur mélancolique qui caractérisait les numéros précédents.
+
+            La nouvelle direction artistique repose sur un parti pris fort : traiter chaque double page comme un territoire à arpenter. Les photos, toutes en argentique, sont cadrées agressivement, parfois tronquées, toujours en dialogue tension avec la typographie. Les textes ne flottent pas — ils s'ancrent, s'opposent, résistent.
+
+            La grille typographique travaille l'alignement gauche strict, les espaces vides assumés. La couverture, en papier kraft non couché, reçoit un gaufrage à sec du titre. L'ensemble tient sur une palette bichromie — noir profond, beige de lin — qui traverse les 220 pages sans faiblir.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =============================================
+         GALERIE D'IMAGES DU PROJET
+         ============================================= -->
+    <section class="projet-gallery" aria-labelledby="galerie-titre">
+
+      <h2 class="section-title" id="galerie-titre">Images du projet</h2>
+
+      <div class="projet-gallery-grid">
+
+        <figure class="projet-gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=900&q=80"
+            alt="Sommet enneigé photographié de nuit avec un flash argentique — étoiles visibles, grain dense"
+          >
+          <figcaption class="image-caption">Double page intérieure — photographie argentique pleine page, typographie en surimpression blanche.</figcaption>
+        </figure>
+
+        <figure class="projet-gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1470770903676-69b98201ea1c?w=900&q=80"
+            alt="Lac de montagne sous un ciel d'orage chargé, reflets dramatiques, grain argentique visible"
+          >
+          <figcaption class="image-caption">Couverture de l'almanach — kraft non couché, gaufrage à sec, bichromie noir et beige lin.</figcaption>
+        </figure>
+
+        <figure class="projet-gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=900&q=80"
+            alt="Sentier de montagne photographié en contre-plongée sous un ciel dramatique, flash frontal argentique"
+          >
+          <figcaption class="image-caption">Système typographique intérieur — grille stricte, corps 10/14, titres en grotesque condensé.</figcaption>
+        </figure>
+
+        <figure class="projet-gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1523712999610-f77fbcfc3843?w=900&q=80"
+            alt="Pinède en altitude baignée dans une lumière brumeuse matinale, grain de film 400 ISO"
+          >
+          <figcaption class="image-caption">Détail de mise en page — cadrage agressif et dialogue texte-image sur papier offset 90g.</figcaption>
+        </figure>
+
+      </div>
+
+    </section>
+
+    <!-- =============================================
+         NAVIGATION ENTRE PROJETS
+         ============================================= -->
+    <nav class="projet-nav" aria-label="Navigation entre les projets">
+      <a href="projet-01.html" class="projet-nav-link">← Projet précédent</a>
+      <a href="projet-03.html" class="projet-nav-link">Projet suivant →</a>
+    </nav>
+
+  </main>
+
+  <!-- =============================================
+       FOOTER
+       ============================================= -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">Studio Jana</span>
+        <a href="mailto:bonjour@studiojana.fr" class="footer-email">bonjour@studiojana.fr</a>
+      </div>
+      <div class="footer-social">
+        <span class="footer-social-title">Suivre le studio</span>
+        <ul class="footer-social-links">
+          <li><a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram de Studio Jana">Instagram</a></li>
+          <li><a href="https://behance.net" target="_blank" rel="noopener" aria-label="Behance de Studio Jana">Behance</a></li>
+          <li><a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn de Studio Jana">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <a href="mentions-legales.html" class="footer-legal">Mentions légales</a>
+      <p class="footer-copy">© 2025 Studio Jana. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

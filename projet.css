@@ -1,0 +1,203 @@
+/* =============================================
+   PROJET.CSS — Studio Jana
+   Gabarit commun à toutes les pages de détail projet.
+   Ce fichier est utilisé par : projet-01.html, projet-02.html, etc.
+   ============================================= */
+
+/* Image pleine largeur en haut de page */
+.projet-hero-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  /* overflow: hidden isolé ici pour contenir l'image dans ses dimensions */
+  overflow: hidden;
+}
+
+.projet-hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: contrast(1.1) saturate(0.85) sepia(0.1);
+}
+
+/* Zone de contenu texte du projet */
+.projet-content {
+  padding: var(--spacing-xl) var(--spacing-lg);
+  background-color: var(--bg-page);
+}
+
+/* Disposition : méta à gauche, texte à droite */
+.projet-layout {
+  display: flex;
+  flex-direction: row;
+  gap: var(--spacing-xl);
+  align-items: flex-start;
+}
+
+/* Colonne gauche : méta-données */
+.projet-meta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  min-width: 200px;
+  border-right: var(--border-brutal);
+  padding-right: var(--spacing-xl);
+}
+
+.projet-meta-label {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-accent);
+  margin-bottom: 2px;
+}
+
+.projet-meta-value {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  text-transform: uppercase;
+}
+
+/* Colonne droite : texte principal */
+.projet-text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  flex: 1;
+}
+
+/* Titre du projet */
+.projet-title {
+  font-family: var(--font-heading);
+  font-size: calc(var(--font-size-base) * 3.5);
+  font-weight: 700;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: -0.03em;
+  line-height: 0.95;
+}
+
+/* Accroche du projet */
+.projet-intro {
+  font-family: var(--font-body);
+  font-size: calc(var(--font-size-base) * 1.1);
+  color: var(--text-secondary);
+  line-height: 1.7;
+  border-left: 4px solid var(--color-accent);
+  padding-left: var(--spacing-md);
+}
+
+/* Corps du texte du projet */
+.projet-body {
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  color: var(--text-secondary);
+  line-height: 1.8;
+  max-width: 680px;
+}
+
+/* Galerie d'images du projet */
+.projet-gallery {
+  padding: var(--spacing-xl) var(--spacing-lg);
+  background-color: var(--bg-page);
+  border-top: var(--border-brutal);
+}
+
+/* Grille galerie */
+.projet-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-md);
+}
+
+/* Carte image dans la galerie */
+.projet-gallery-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.projet-gallery-item img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  filter: contrast(1.05) saturate(0.9);
+  border: var(--border-brutal);
+  transition: filter var(--transition-base);
+}
+
+.projet-gallery-item img:hover {
+  filter: contrast(1.2) saturate(1) sepia(0.05);
+}
+
+/* Navigation entre projets */
+.projet-nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-lg) var(--spacing-lg);
+  border-top: var(--border-brutal);
+  background-color: var(--bg-page);
+}
+
+.projet-nav-link {
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-primary);
+  border-bottom: 2px solid var(--text-primary);
+  padding-bottom: 2px;
+  transition: color var(--transition-base), border-color var(--transition-base);
+}
+
+.projet-nav-link:hover {
+  color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+/* --- Responsive : mobile max 768px --- */
+@media (max-width: 768px) {
+  .projet-hero-image {
+    aspect-ratio: 4 / 3;
+  }
+
+  .projet-content {
+    padding: var(--spacing-lg) var(--spacing-md);
+  }
+
+  .projet-layout {
+    flex-direction: column;
+    gap: var(--spacing-lg);
+  }
+
+  .projet-meta {
+    border-right: none;
+    padding-right: 0;
+    border-bottom: var(--border-brutal);
+    padding-bottom: var(--spacing-md);
+    min-width: auto;
+    width: 100%;
+  }
+
+  .projet-title {
+    font-size: calc(var(--font-size-base) * 2.2);
+  }
+
+  .projet-gallery {
+    padding: var(--spacing-lg) var(--spacing-md);
+  }
+
+  .projet-gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .projet-nav {
+    padding: var(--spacing-md);
+  }
+}

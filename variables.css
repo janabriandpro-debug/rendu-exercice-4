@@ -1,0 +1,33 @@
+/* =============================================
+   VARIABLES.CSS — Studio Jana
+   C'est ici que tu personnalises tout le site.
+   Change une valeur → tout le site s'adapte.
+   ============================================= */
+
+:root {
+
+  /* --- Couleurs --- */
+  --color-primary:    #514E1A;  /* boutons, liens, éléments forts */
+  --color-accent:     #C5D101;  /* highlights, hover, mise en valeur */
+  --bg-page:          #514E1A;  /* arrière-plan général de la page */
+  --bg-card:          #3D3B12;  /* arrière-plan des cartes et blocs */
+  --text-primary:     #C5D101;  /* texte principal, titres */
+  --text-secondary:   #a8b800;  /* texte secondaire, labels, légendes */
+
+  /* --- Typographie --- */
+  --font-heading:    'Space Grotesk', serif;
+  --font-body:       'AREA NORMAL', sans-serif;
+  --font-size-base:  16px;
+
+  /* --- Espacements --- */
+  --spacing-sm:  8px;
+  --spacing-md:  16px;
+  --spacing-lg:  32px;
+  --spacing-xl:  64px;
+
+  /* --- Divers --- */
+  --radius-card:     0px;        /* brutaliste = pas d'arrondi */
+  --transition-base: 0.2s ease;
+  --border-brutal:   3px solid var(--color-accent);
+
+}

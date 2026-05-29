@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Studio Jana</title>
+  <meta name="description" content="Contactez Studio Jana pour discuter de votre projet de direction artistique, branding ou design graphique.">
+
+  <!-- Google Fonts : Space Grotesk -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Feuilles de style dans l'ordre imposé -->
+  <link rel="stylesheet" href="variables.css">
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="nav.css">
+  <link rel="stylesheet" href="hero.css">
+  <link rel="stylesheet" href="projects.css">
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="footer.css">
+</head>
+<body>
+
+  <!-- =============================================
+       NAVIGATION PRINCIPALE
+       ============================================= -->
+  <header>
+    <nav class="site-nav" aria-label="Navigation principale">
+      <a href="index.html" class="nav-logo">Studio Jana</a>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="galerie-projets.html">Projets</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <ul class="nav-social">
+          <li><a href="https://instagram.com" aria-label="Instagram de Studio Jana" target="_blank" rel="noopener">IG</a></li>
+          <li><a href="https://behance.net" aria-label="Behance de Studio Jana" target="_blank" rel="noopener">BE</a></li>
+          <li><a href="https://linkedin.com" aria-label="LinkedIn de Studio Jana" target="_blank" rel="noopener">LI</a></li>
+        </ul>
+        <a href="contact.html" class="nav-cta">Travailler ensemble</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="nav-spacer"></div>
+
+  <main>
+
+    <!-- =============================================
+         EN-TÊTE DE PAGE CONTACT
+         ============================================= -->
+    <section class="hero" style="min-height: 35vh; justify-content: flex-end;" aria-labelledby="contact-page-heading">
+      <h1 class="hero-title" id="contact-page-heading">Travaillons<br>ensemble.</h1>
+      <p class="hero-tagline">
+        Un projet de branding, une direction artistique, une collaboration — on prend le temps de se parler avant de commencer.
+      </p>
+    </section>
+
+    <!-- =============================================
+         SECTION CONTACT : INFOS + FORMULAIRE
+         ============================================= -->
+    <section class="contact-section" aria-labelledby="contact-form-heading">
+
+      <h2 class="section-title" id="contact-form-heading">Prendre contact</h2>
+
+      <div class="contact-layout">
+
+        <!-- Informations à gauche -->
+        <div class="contact-info">
+
+          <p class="contact-intro">
+            Studio Jana répond à toutes les demandes sous 48h ouvrées. Pour les projets urgents ou les questions rapides, l'email direct est le moyen le plus rapide. On sera heureux de discuter de ce que vous avez en tête.
+          </p>
+
+          <a href="mailto:bonjour@studiojana.fr" class="contact-email">bonjour@studiojana.fr</a>
+
+          <!-- Réseaux sociaux en bas de colonne info -->
+          <div>
+            <p style="font-family: var(--font-body); font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-secondary); margin-bottom: var(--spacing-sm);">Suivre le studio</p>
+            <ul style="display: flex; flex-direction: column; gap: var(--spacing-sm);">
+              <li>
+                <a href="https://instagram.com" target="_blank" rel="noopener" style="font-family: var(--font-body); font-size: 0.9rem; color: var(--text-primary); text-transform: uppercase; border-bottom: 2px solid var(--color-accent); padding-bottom: 2px;">
+                  Instagram →
+                </a>
+              </li>
+              <li>
+                <a href="https://behance.net" target="_blank" rel="noopener" style="font-family: var(--font-body); font-size: 0.9rem; color: var(--text-primary); text-transform: uppercase; border-bottom: 2px solid var(--color-accent); padding-bottom: 2px;">
+                  Behance →
+                </a>
+              </li>
+              <li>
+                <a href="https://linkedin.com" target="_blank" rel="noopener" style="font-family: var(--font-body); font-size: 0.9rem; color: var(--text-primary); text-transform: uppercase; border-bottom: 2px solid var(--color-accent); padding-bottom: 2px;">
+                  LinkedIn →
+                </a>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- Formulaire à droite -->
+        <!-- Pas de balise <form> : utilise action="" method="post" si tu veux l'activer avec un service comme Netlify Forms -->
+        <div class="contact-form" role="form" aria-label="Formulaire de contact">
+
+          <div class="form-group">
+            <label class="form-label" for="nom">Votre nom</label>
+            <input class="form-input" type="text" id="nom" name="nom" placeholder="Jana Müller" autocomplete="name">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="email">Votre email</label>
+            <input class="form-input" type="email" id="email" name="email" placeholder="bonjour@votresite.fr" autocomplete="email">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="discipline">Type de projet</label>
+            <input class="form-input" type="text" id="discipline" name="discipline" placeholder="Branding, direction artistique, illustration…">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="message">Votre message</label>
+            <textarea class="form-textarea" id="message" name="message" placeholder="Décrivez votre projet, vos objectifs, votre calendrier…" rows="6"></textarea>
+          </div>
+
+          <!-- Bouton d'envoi (pas de JS : il faudra connecter ce bouton à un backend ou un service de formulaire) -->
+          <button type="button" class="form-submit" aria-label="Envoyer le message de contact">
+            Envoyer le message
+          </button>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- =============================================
+       FOOTER
+       ============================================= -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">Studio Jana</span>
+        <a href="mailto:bonjour@studiojana.fr" class="footer-email">bonjour@studiojana.fr</a>
+      </div>
+      <div class="footer-social">
+        <span class="footer-social-title">Suivre le studio</span>
+        <ul class="footer-social-links">
+          <li><a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram de Studio Jana">Instagram</a></li>
+          <li><a href="https://behance.net" target="_blank" rel="noopener" aria-label="Behance de Studio Jana">Behance</a></li>
+          <li><a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn de Studio Jana">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <a href="mentions-legales.html" class="footer-legal">Mentions légales</a>
+      <p class="footer-copy">© 2025 Studio Jana. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

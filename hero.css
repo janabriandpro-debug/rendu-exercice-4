@@ -1,0 +1,77 @@
+/* =============================================
+   HERO.CSS — Studio Jana
+   Styles de la grande bannière d'introduction.
+   ============================================= */
+
+/* Section hero : pleine hauteur, ambiance brutaliste */
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  min-height: 90vh;
+  padding: var(--spacing-xl) var(--spacing-lg);
+  background-color: var(--bg-page);
+  border-bottom: var(--border-brutal);
+}
+
+/* Titre principal — massif, brutaliste */
+.hero-title {
+  font-family: var(--font-heading);
+  font-size: calc(var(--font-size-base) * 5);
+  font-weight: 700;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: -0.03em;
+  line-height: 0.95;
+  max-width: 900px;
+  margin-bottom: var(--spacing-lg);
+}
+
+/* Accroche courte sous le titre */
+.hero-tagline {
+  font-family: var(--font-body);
+  font-size: calc(var(--font-size-base) * 1.1);
+  color: var(--text-secondary);
+  max-width: 520px;
+  line-height: 1.6;
+  border-left: 4px solid var(--color-accent);
+  padding-left: var(--spacing-md);
+  margin-bottom: var(--spacing-xl);
+}
+
+/* Disciplines listées horizontalement */
+.hero-disciplines {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+}
+
+.hero-discipline-tag {
+  font-family: var(--font-heading);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--bg-page);
+  background-color: var(--color-accent);
+  padding: 4px var(--spacing-sm);
+  border: 2px solid var(--color-accent);
+}
+
+/* --- Responsive : mobile max 768px --- */
+@media (max-width: 768px) {
+  .hero {
+    min-height: 70vh;
+    padding: var(--spacing-lg) var(--spacing-md);
+  }
+
+  .hero-title {
+    font-size: calc(var(--font-size-base) * 2.8);
+  }
+
+  .hero-tagline {
+    font-size: var(--font-size-base);
+  }
+}

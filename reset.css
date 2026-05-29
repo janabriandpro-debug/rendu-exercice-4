@@ -1,0 +1,13 @@
+/* =============================================
+   RESET.CSS — Studio Jana
+   Remet à zéro les styles par défaut du navigateur.
+   Ne touche pas à ce fichier sauf si tu sais ce que tu fais.
+   ============================================= */
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; padding: 0; }
+img, video { max-width: 100%; display: block; }
+ul { list-style: none; margin: 0; padding: 0; }
+a { text-decoration: none; color: inherit; }
+h1, h2, h3, h4, h5, h6 { margin: 0; }
+p { margin: 0; }
